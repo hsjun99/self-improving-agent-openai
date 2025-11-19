@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "self-improving-agent"
+version = "0.1.0"
+description = "Self-evolving summarization agent with OpenAI Evals, built with FastAPI and Poetry."
+authors = ["Your Name <you@example.com>"]
+license = "MIT"
+readme = "README.md"
+packages = [{ include = "app" }]
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.14"
+fastapi = "^0.115.0"
+uvicorn = { extras = ["standard"], version = "^0.30.0" }
+openai = "^1.50.0"
+pydantic = "^2.8.0"
+pandas = "^2.2.0"
+python-dotenv = "^1.0.1"
+litellm = "^1.51.0"
+gepa = "^0.0.22"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.0"
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"
+
+
